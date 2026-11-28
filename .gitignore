@@ -10,7 +10,6 @@ venv/
 
 # Local datasets and large files
 datasets/
-artifacts/training/
 
 # OS files
 .DS_Store
